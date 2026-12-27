@@ -1,55 +1,90 @@
 # Abdur Rahman
 
-**AI Operations & Automation · Workflow & Internal Tool Builder**  
-Muscat, Oman (UTC+4 · Remote EU Hours) · [abdurrahmanq29@gmail.com](mailto:abdurrahmanq29@gmail.com)
+**AI Operations Engineer · MCP Tool Servers · Multi-Provider LLM Pipelines & Internal Dashboards**  
+Muscat, Oman (UTC+4 · Remote EU Hours · **Available 10–20 hrs/wk**) · [abdurrahmanq29@gmail.com](mailto:abdurrahmanq29@gmail.com)
 
 ---
 
-### About
+### 30-Second Engineering Summary
 
-Self-taught Python programmer (coding since age 10) with completed Cambridge International A Levels (Mathematics, Physics, Computer Science) and Cambridge IGCSEs, applying for the September/October 2027 university intake.
+I design, ship, and verify production AI-operations tooling, Model Context Protocol (MCP) servers, multi-provider LLM pipelines, and internal web/desktop dashboards.
 
-Over the past year, I have managed AI-assisted software and automation builds end-to-end using Claude Code, Antigravity, Gemini, and ChatGPT—designing architectures, reviewing outputs, and stepping directly into code to write API integrations, debug pipelines, and ship production fixes.
+- **Paid Production Delivery:** Shipped a 4-app Canteen Management System (Node.js, Prisma, React, Electron, Oracle Cloud) running **`255+` live Oracle ERP REST calls** with **`209` passing tests** (`Jul–Dec 2026`).
+- **Agent Infrastructure & Evals:** Built a **57-tool MCP Agent Watchdog** (`351 + 107` passing tests) benchmarked via **OpenAI Codex A/B evaluation**, plus a **24-tool Study Helper MCP server** (`160+` PDF-to-Markdown docs, Google Calendar OAuth2).
+- **Resilient LLM Pipelines:** Engineered **JobRadar `v0.3.0`** (`1,041` jobs / `605` scored, **6-provider LLM failover**, `182` passing tests) and a **171-note Obsidian Knowledge Vault** verifying `2,019` line-bounded code pointers.
 
-> **Why walkthrough repositories?** Client software and complex operational repositories are kept private for confidentiality and data privacy. Each showcase repository below provides verified architecture diagrams, technical walkthroughs, anonymized UI previews, and test results. Live code walkthroughs are available on request.
+*Client and private operational codebases remain confidential; every showcase repository below publishes verified architecture diagrams, sanitized protocol/data proofs, and honest test telemetry. Live code walkthroughs available on request.*
 
 ---
 
-### Featured Project Walkthroughs
+### Featured Architecture Previews
 
-#### Flagship Paid Client Project
-| Project | Status | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| [**Canteen Management System (CMS)**](https://github.com/abdurrahmanq29/canteen-management-system-showcase) | Paid Client Project | Node.js, Express, Prisma, React, Electron, Oracle Cloud | 4-app HR & canteen portal (admin dashboard, employee desk, Windows Electron kiosk), Oracle ERP REST APIs, shift meal rules, billing CSV exports, **137 passing tests**. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdurrahmanq29/canteen-management-system-showcase">
+        <img src="https://raw.githubusercontent.com/abdurrahmanq29/canteen-management-system-showcase/main/assets/01_architecture.png" alt="Canteen Management System Architecture" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/abdurrahmanq29/canteen-management-system-showcase">Canteen Management System (CMS)</a></strong><br />
+      Paid Client Project (Jul–Dec 2026) · 255+ live Oracle ERP calls · 4-app HR/kiosk platform · <strong>209 passing tests</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdurrahmanq29/mcp-agent-watchdog-showcase">
+        <img src="https://raw.githubusercontent.com/abdurrahmanq29/mcp-agent-watchdog-showcase/main/assets/01_mcp_watchdog_architecture.png" alt="MCP Agent Watchdog Architecture" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/abdurrahmanq29/mcp-agent-watchdog-showcase">MCP Agent Watchdog</a></strong><br />
+      57-tool MCP supervision &amp; telemetry server · OpenAI Codex A/B evaluation · <strong>351 + 107 passing tests</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdurrahmanq29/jobradar-ai-pipeline-showcase">
+        <img src="https://raw.githubusercontent.com/abdurrahmanq29/jobradar-ai-pipeline-showcase/main/assets/01_jobradar_pipeline.png" alt="JobRadar v0.3.0 AI Pipeline" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/abdurrahmanq29/jobradar-ai-pipeline-showcase">JobRadar AI Pipeline (v0.3.0)</a></strong><br />
+      1,041 jobs ingested / 605 scored · 6-provider LLM failover · IMAP + ATS connectors · <strong>182 passing tests</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdurrahmanq29/study-helper-mcp-agent-showcase">
+        <img src="https://raw.githubusercontent.com/abdurrahmanq29/study-helper-mcp-agent-showcase/main/assets/01_mcp_study_ecosystem.png" alt="Study Helper 24-Tool MCP Ecosystem" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/abdurrahmanq29/study-helper-mcp-agent-showcase">Study Helper MCP Agent (Nov 2026)</a></strong><br />
+      24-tool MCP JSON-RPC hub · 160+ PDF-to-Markdown docs · SymPy/Typst + Google Calendar OAuth2 · <strong>14 Vitest pass</strong>.
+    </td>
+  </tr>
+</table>
 
-#### AI Operations, Automation & Knowledge Systems
-| Project | Status | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| [**JobRadar — Automated Job Pipeline & AI Studio**](https://github.com/abdurrahmanq29/jobradar-ai-pipeline-showcase) | Personal Build | Python, FastAPI, SQLite FTS5, Gemini/Groq/Ollama, IMAP, React/TS | 13-connector job ingestion (REST APIs, ATS feeds, IMAP email alerts), 531 listings / 483 scored, multi-provider LLM routing, claim auditor, DE→EN translator, **158 passing tests**. |
-| [**Study Helper Agent — 24-Tool MCP Assistant**](https://github.com/abdurrahmanq29/study-helper-mcp-agent-showcase) | Personal Build | Python, FastAPI, MCP (JSON-RPC), Google Calendar API, WhatsApp, SymPy, Next.js | 24-tool MCP server automating Moodle sync, timetable parsing, Google Calendar OAuth2 time-blocking, 160+ PDF-to-Markdown docs, SymPy verification, **14 passing frontend tests**. |
-| [**B2B Lead Intelligence & Reporting Dashboard**](https://github.com/abdurrahmanq29/b2b-lead-intelligence-showcase) | Prototype Demo | Next.js, TypeScript, Playwright, Cheerio, Prisma, Gemini, SheetJS | Automated Google Maps, website, and social audits across 131 businesses with 0–100 opportunity scoring, Gemini outreach drafts, SSE logs, and Excel (`.xlsx`) exports. |
-| [**Cross-Project Engineering Knowledge Base**](https://github.com/abdurrahmanq29/engineering-knowledge-vault-showcase) | Personal Build | Obsidian Markdown, Python (`unittest`), `context-mode` MCP | 171 structured notes across 8 repositories (43 patterns, 43 postmortems, 24 ADRs, 39 tech hubs) with a strict graph/link linter verifying 1,145 edges & 2,019 code pointers (`0` errors). |
+---
 
-#### Additional Engineering & Computer Vision Prototypes
-| Project | Status | Stack | Highlights |
+### Full Showcase Index (9 Projects)
+
+| Project | Type & Timeline | Stack | Verified Highlights |
 | :--- | :--- | :--- | :--- |
-| [**Automated Omani ALPR & Fleet Audit System**](https://github.com/abdurrahmanq29/oman-alpr-fleet-audit-showcase) | Prototype Demo | Python, FastAPI, PyTorch, TrOCR, YOLOS, CLIP, APScheduler, Next.js | Fine-tuned TrOCR bilingual Latin/Arabic plate OCR (95.2% exact match on 500 plates), 10k synthetic plate generator, fraud arbitration, nightly email reports, **39 passing tests**. |
-| [**Bus Conductor Compliance Monitoring (BCMS)**](https://github.com/abdurrahmanq29/bus-conductor-monitoring-showcase) | Prototype Demo | Python, FastAPI, OpenCV, YOLOv8, OSNet Re-ID, React | Doorway tripwire tracking, 512-D appearance Re-ID, absence state machine, 100-frame ring buffer, automated HTML + MP4 incident emails, live MJPEG dashboard (**44 passing tests**). |
-| [**AI Agency Portal & Streaming RAG Concierge**](https://github.com/abdurrahmanq29/ai-agency-portal-showcase) | Prototype Showcase | React 19, TypeScript, Cloudflare Pages (D1, KV, R2, Vectorize), Gemini 2.5 Flash | Streaming SSE Gemini RAG assistant with frontend tool calling, Clerk JWT order context, KV rate limiting, 18-module admin CMS, and HMAC-SHA512 payment webhooks. |
+| [**Canteen Management System (CMS)**](https://github.com/abdurrahmanq29/canteen-management-system-showcase) | Paid Client · Jul–Dec 2026 | Node.js, Express, Prisma, React, Electron, Oracle Cloud | 4-app HR & canteen platform (admin, employee desk, Windows Electron kiosk), **255+ live Oracle ERP calls**, shift meal rules, billing CSVs, **209 passing tests**. |
+| [**MCP Agent Watchdog**](https://github.com/abdurrahmanq29/mcp-agent-watchdog-showcase) | Personal Build · Dec 2026 | Python, TypeScript, MCP (JSON-RPC), SQLite, OpenAI Codex | **57 MCP tools** for agent supervision, guardrails, and telemetry; benchmarked with **OpenAI Codex A/B evaluation**; **351 + 107 passing tests**. |
+| [**JobRadar AI Pipeline (`v0.3.0`)**](https://github.com/abdurrahmanq29/jobradar-ai-pipeline-showcase) | Personal Build · Dec 2026 | Python, FastAPI, SQLite WAL/FTS5, 6-Provider LLM, IMAP, React/TS | **1,041 jobs / 605 scored**, **6-provider LLM failover**, claim auditor, DE→EN translator, ATS & IMAP ingestion, **182 passing tests**. |
+| [**Study Helper MCP Agent**](https://github.com/abdurrahmanq29/study-helper-mcp-agent-showcase) | Personal Build · Nov 2026 | Python, FastAPI, MCP (JSON-RPC), Google Calendar OAuth2, WhatsApp, SymPy/Typst, Next.js 15 | **24-tool MCP server**, Moodle/StarPlan sync, **160+ PDF-to-Markdown** docs, AST-sandboxed SymPy, **14 passing Vitest frontend tests**. |
+| [**Engineering Knowledge Vault**](https://github.com/abdurrahmanq29/engineering-knowledge-vault-showcase) | Personal Build · Dec 2026 | Obsidian Markdown, Python stdlib (`pytest`), `context-mode` MCP | **171 structured notes** across **8 repos**, **1,145 edges** (`1` component, `0` orphans), **2,019 code pointers**, `3/3` pytest + live drift detection. |
+| [**B2B Lead Intelligence Pipeline**](https://github.com/abdurrahmanq29/b2b-lead-intelligence-showcase) | Prototype Demo · Jul 2026 | Next.js 16, TypeScript, Playwright, Cheerio, Prisma, Gemini, SheetJS | Maps, website & social audits across **131 businesses** (`40` emails, `16` WhatsApp, `28` AI drafts), deterministic `0–100` rubric, SSE + WebM replay, `.xlsx` export. |
+| [**Omani ALPR & Fleet Audit System**](https://github.com/abdurrahmanq29/oman-alpr-fleet-audit-showcase) | Prototype Demo | Python, FastAPI, PyTorch, TrOCR, YOLOS, CLIP, APScheduler, Next.js | Fine-tuned TrOCR bilingual Latin/Arabic plate OCR (**95.2% exact match** on 500 plates), 10k synthetic generator, fraud arbitration, **39 passing tests**. |
+| [**Bus Conductor Monitoring (BCMS)**](https://github.com/abdurrahmanq29/bus-conductor-monitoring-showcase) | Prototype Demo | Python, FastAPI, OpenCV, YOLOv8, OSNet Re-ID, React | Doorway tripwire tracking, 512-D Re-ID, absence state machine, 100-frame ring buffer, automated HTML + MP4 incident emails, **44 passing tests**. |
+| [**AI Agency Portal & RAG Concierge**](https://github.com/abdurrahmanq29/ai-agency-portal-showcase) | Prototype Showcase | React 19, TypeScript, Cloudflare Pages (D1, KV, R2, Vectorize), Gemini 2.5 Flash | Streaming SSE Gemini RAG assistant with frontend tool calling, Clerk JWT order context, KV rate limiting, 18-module admin CMS, HMAC-SHA512 webhooks. |
 
 ---
 
 ### Core Toolkit
 
-- **Automation & AI:** `n8n` (self-hosted Docker/PostgreSQL), Model Context Protocol (MCP), Claude / Claude Code, ChatGPT, Gemini, Antigravity, Groq, Ollama, Prompt & Schema Design
-- **Operations & Reporting:** Google Workspace (Docs, Gmail, Calendar), Slack, WhatsApp APIs, Obsidian Knowledge Bases, Excel (`.xlsx`) & CSV Reporting, Web & API Pipelines
-- **Engineering & Tooling:** Python (`FastAPI`, `Playwright`, `IMAP`, `pytest`), JavaScript / TypeScript (`Node.js`, `Express`, `React`, `Next.js`), REST APIs & Webhooks, PostgreSQL, SQLite, Prisma, Docker, Cloudflare
+- **AI Ops & Agent Tooling:** Model Context Protocol (MCP), Multi-Provider LLM Failover (Gemini, OpenAI/Codex, Claude, Groq, Ollama), `n8n` (self-hosted Docker/PostgreSQL), Structured JSON Schemas & Evals
+- **Backend & Data Pipelines:** Python (`FastAPI`, `Playwright`, `SymPy`, `IMAP`, `pytest`), TypeScript / Node.js (`Express`, `Next.js`, `React`, `Electron`, `Prisma`), SQLite WAL/FTS5, PostgreSQL, Oracle REST APIs, Cloudflare Workers/D1/KV
+- **Operations & Reporting:** Google Workspace (Calendar OAuth2, Gmail, Docs), WhatsApp APIs (WAHA/Meta), Obsidian Knowledge Graphs, SheetJS (`.xlsx`) & CSV Billing Exports
 
 ---
 
 ### Education & Languages
 
-- **Prospective University Student** — Applying for September/October 2027 intake
-- **Cambridge International A Levels** — Mathematics, Physics, Computer Science *(Completed)*
-- **Cambridge IGCSE** — Computer Science, Mathematics, Physics, English as a First Language, Chemistry *(Completed)*
+- **Cambridge International A Levels** — Mathematics, Physics, Computer Science *(Completed)* · Applying for Sep/Oct 2027 university intake
 - **English:** C1 CEFR (IELTS 7.5 Overall)
