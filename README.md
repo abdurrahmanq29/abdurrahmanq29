@@ -17,46 +17,51 @@ I design, ship, and verify production AI-operations tooling, Model Context Proto
 
 ---
 
-### Featured Architecture Previews
+### Engineering Systems Map
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abdurrahmanq29/canteen-management-system-showcase">
-        <img src="https://raw.githubusercontent.com/abdurrahmanq29/canteen-management-system-showcase/main/assets/01_architecture.png" alt="Canteen Management System Architecture" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/abdurrahmanq29/canteen-management-system-showcase">Canteen Management System (CMS)</a></strong><br />
-      Paid Client Project (Jul–Dec 2026) · 255+ live Oracle ERP calls · 4-app HR/kiosk platform · <strong>209 passing tests</strong>.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abdurrahmanq29/mcp-agent-watchdog-showcase">
-        <img src="https://raw.githubusercontent.com/abdurrahmanq29/mcp-agent-watchdog-showcase/main/assets/01_mcp_watchdog_architecture.png" alt="MCP Agent Watchdog Architecture" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/abdurrahmanq29/mcp-agent-watchdog-showcase">Autonomous AI Trading Desk &amp; Watchdog</a></strong><br />
-      57-tool MCP server &amp; zero-token 5s watchdog · pure-SVG LAN dashboard · <strong>351 passing tests</strong> (paper-only).
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abdurrahmanq29/jobradar-ai-pipeline-showcase">
-        <img src="https://raw.githubusercontent.com/abdurrahmanq29/jobradar-ai-pipeline-showcase/main/assets/01_jobradar_pipeline.png" alt="JobRadar v0.3.0 AI Pipeline" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/abdurrahmanq29/jobradar-ai-pipeline-showcase">JobRadar AI Pipeline (v0.3.0)</a></strong><br />
-      1,041 jobs ingested / 605 scored · 6-provider LLM failover · IMAP + ATS connectors · <strong>182 passing tests</strong>.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abdurrahmanq29/study-helper-mcp-agent-showcase">
-        <img src="https://raw.githubusercontent.com/abdurrahmanq29/study-helper-mcp-agent-showcase/main/assets/01_mcp_study_ecosystem.png" alt="Study Helper 24-Tool MCP Ecosystem" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/abdurrahmanq29/study-helper-mcp-agent-showcase">Study Helper MCP Agent (Nov 2026)</a></strong><br />
-      24-tool MCP JSON-RPC hub · 160+ PDF-to-Markdown docs · SymPy/Typst + Google Calendar OAuth2 · <strong>14 Vitest pass</strong>.
-    </td>
-  </tr>
-</table>
+```mermaid
+flowchart LR
+    subgraph ENT["Paid Enterprise Production"]
+        CMS["Canteen Management System<br/>4-App Platform · HID OMNIKEY<br/>Oracle ERP · 209 Tests"]
+    end
+
+    subgraph MCP["Agent & MCP Infrastructure"]
+        TRD["AI Trading Desk & Watchdog<br/>57 MCP Tools · Zero-Token 5s Loop<br/>351 Tests (Paper-Only)"]
+        STD["Study Helper MCP Agent<br/>24 MCP Tools · 160+ PDFs<br/>GCal OAuth2 · SymPy / Typst"]
+    end
+
+    subgraph PIP["Multi-LLM & Knowledge Systems"]
+        JBR["JobRadar v0.3.0<br/>13 Connectors · 6-LLM Failover<br/>1,041 Jobs · 182 Tests"]
+        KVT["Engineering Knowledge Vault<br/>171 Obsidian Notes · 1,145 Edges<br/>2,019 Verified Code Pointers"]
+    end
+
+    subgraph CV["Vision & Prototype Showcases"]
+        ALPR["Oman ALPR Fleet Audit<br/>TrOCR 95.2% · CLIP · 39 Tests"]
+        BCMS["Bus Conductor Monitoring<br/>YOLOv8 · OSNet Re-ID · 44 Tests"]
+        B2B["B2B Lead Intelligence<br/>131 Leads · 0-100 Scorer"]
+        AGY["AI Agency Portal<br/>Cloudflare Edge · Gemini RAG"]
+    end
+
+    ENT -.->|"Indexed Patterns & ADRs"| KVT
+    MCP -.->|"Indexed Patterns & ADRs"| KVT
+    JBR -.->|"Live Drift Check"| KVT
+    CV -.->|"Indexed Patterns & ADRs"| KVT
+
+    classDef prod fill:#14453d,stroke:#34d399,color:#f8fafc,stroke-width:2px
+    classDef agent fill:#3b1f5e,stroke:#c084fc,color:#f8fafc,stroke-width:2px
+    classDef pipe fill:#1e3a5f,stroke:#60a5fa,color:#f8fafc,stroke-width:2px
+    classDef proto fill:#5c340a,stroke:#fbbf24,color:#f8fafc,stroke-width:2px
+
+    class CMS prod
+    class TRD,STD agent
+    class JBR,KVT pipe
+    class ALPR,BCMS,B2B,AGY proto
+
+    style ENT fill:none,stroke:#34d399,stroke-width:2px,stroke-dasharray:5 5
+    style MCP fill:none,stroke:#c084fc,stroke-width:2px,stroke-dasharray:5 5
+    style PIP fill:none,stroke:#60a5fa,stroke-width:2px,stroke-dasharray:5 5
+    style CV fill:none,stroke:#fbbf24,stroke-width:2px,stroke-dasharray:5 5
+```
 
 ---
 
